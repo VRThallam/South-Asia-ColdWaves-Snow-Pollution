@@ -1,0 +1,53 @@
+{
+  "n_snapshots": 184,
+  "period": "1980-2025 (DJFM 15th 00 UTC)",
+  "dec_2026_status": "Not yet populated in ARCO-ERA5 as of 2026-12-31 (2026-10-01 is populated; 2026-12-26 returns NaN).",
+  "top5_kashmir_snow_dates": [
+    {
+      "time": "1996-03-15",
+      "sf_mm_h": 1.4209,
+      "sf_max_mm_h": 4.9701,
+      "t2m_c": -1.412,
+      "ivt": 139.04,
+      "blh_m": 127.75,
+      "vc_m2_s": 375.0
+    },
+    {
+      "time": "1998-01-15",
+      "sf_mm_h": 1.0106,
+      "sf_max_mm_h": 3.7618,
+      "t2m_c": -11.029,
+      "ivt": 65.64,
+      "blh_m": 121.44,
+      "vc_m2_s": 250.9
+    },
+    {
+      "time": "1996-02-15",
+      "sf_mm_h": 1.00779,
+      "sf_max_mm_h": 5.5797,
+      "t2m_c": -8.062,
+      "ivt": 36.68,
+      "blh_m": 111.94,
+      "vc_m2_s": 147.9
+    },
+    {
+      "time": "1990-12-15",
+      "sf_mm_h": 0.87351,
+      "sf_max_mm_h": 4.286,
+      "t2m_c": -8.253,
+      "ivt": 63.32,
+      "blh_m": 132.94,
+      "vc_m2_s": 300.5
+    },
+    {
+      "time": "1996-01-15",
+      "sf_mm_h": 0.78834,
+      "sf_max_mm_h": 3.7903,
+      "t2m_c": -10.358,
+      "ivt": 93.56,
+      "blh_m": 184.84,
+      "vc_m2_s": 837.1
+    }
+  ],
+  "runtime_s": 1312.4
+}

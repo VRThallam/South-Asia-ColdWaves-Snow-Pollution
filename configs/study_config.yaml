@@ -1,0 +1,52 @@
+study:
+  title: "Physical drivers, climate-mode modulation, and air-quality coupling of winter cold waves and extreme snowfall across Kashmir and South Asia"
+  target_journal: "JGR: Atmospheres"
+  mode: "pure_process_analysis" # strictly no ML/SHAP
+  seed: 42
+  domain_south_asia: [10.0, 45.0, 55.0, 100.0] # lat_min, lat_max, lon_min, lon_max
+  domain_eurasian_waves: [15.0, 72.0, -20.0, 110.0]
+  climatology_period: "1980-2025" # NDJF / DJFM winters
+  case_study_event: "2026-12-25 to 2026-12-28 (Kashmir extreme snowfall, cold wave & Gurez avalanche)"
+
+regions:
+  Kashmir_WH: [32.5, 36.5, 73.0, 77.5]    # Kashmir Valley & Western Himalaya (Pir Panjal / Gurez)
+  HinduKush_Pak: [30.0, 36.5, 67.0, 73.0] # Northern Pakistan / Hindu Kush / Afghanistan
+  NW_India_IGP: [25.0, 32.5, 72.0, 82.0]  # Punjab, Haryana, Delhi-NCR, W. Uttar Pradesh (IGP pollution core)
+  Central_IGP: [23.0, 29.0, 82.0, 90.0]   # Central/Eastern IGP (Bihar, E. UP, Bangladesh border)
+  Central_E_Him: [26.5, 31.5, 77.5, 92.0] # Himachal, Uttarakhand, Nepal, Sikkim Himalaya
+
+data_sources:
+  arco_era5:
+    url: "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3"
+    variables_single_level:
+      - 2m_temperature
+      - boundary_layer_height
+      - 10m_u_component_of_wind
+      - 10m_v_component_of_wind
+      - mean_sea_level_pressure
+      - total_precipitation
+      - snowfall
+      - total_column_water_vapour
+      - vertical_integral_of_eastward_water_vapour_flux
+      - vertical_integral_of_northward_water_vapour_flux
+      - zero_degree_level
+  climate_indices_shared:
+    monthly: "/Users/venu/Library/CloudStorage/GoogleDrive-venux4@gmail.com/My Drive/Publishing/Working/Global-AR-Climate-Modes-JGR/data/raw/indices/monthly_climate_indices.csv"
+    daily_mjo: "/Users/venu/Library/CloudStorage/GoogleDrive-venux4@gmail.com/My Drive/Publishing/Working/Global-AR-Climate-Modes-JGR/data/raw/indices/daily_mjo.csv"
+  panlu_ar_mask_shared: "/Users/venu/Library/CloudStorage/GoogleDrive-venux4@gmail.com/My Drive/Publishing/Working/Global-AR-Lightning-JGR/data/raw/panlu/PanLu_ERA5_0p25deg_6hourly_AR_mask_1940-2025.nc"
+
+spatiotemporal_stratification:
+  spatial: ["Kashmir_WH", "HinduKush_Pak", "NW_India_IGP", "Central_IGP", "Central_E_Him", "South_Asia_grid"]
+  temporal: ["NDJF_seasonal_cycle", "DJFM_winter_months", "1980-2025_annual_trends_TheilSen_MK", "decades_1980s_2020s", "Dec_2026_synoptic_evolution"]
+  modes: ["NAO", "AO", "ENSO_Nino34", "IOD_DMI", "PNA", "MJO_Phases_1_8"]
+
+pollution_diagnostics:
+  ventilation_coefficient: "VC = BLH (m) * Wind10 (m s-1)"
+  stagnation_proxy: "BLH < 250 m and Wind10 < 3.0 m s-1"
+  note: "Direct observational PM2.5 will be ingested if publicly accessible without auth; otherwise physical trapping/ventilation & wet-scavenging diagnostics are reported transparently with zero fabricated PM2.5 values."
+
+outputs:
+  figures_dir: "figures"
+  processed_dir: "data/processed"
+  manuscript_dir: "manuscript"
+  dpi: 300

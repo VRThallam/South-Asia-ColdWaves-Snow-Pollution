@@ -1,0 +1,22 @@
+{
+  "Srinagar_tmin_pm25_rho": -0.172,
+  "Srinagar_tmin_pm25_p": 0.000146,
+  "Delhi_tmin_pm25_rho": -0.4,
+  "Delhi_tmin_pm25_p": 4.56e-20,
+  "Lahore_tmin_pm25_rho": -0.605,
+  "Lahore_tmin_pm25_p": 1.31e-49,
+  "Patna_tmin_pm25_rho": -0.474,
+  "Patna_tmin_pm25_p": 1.9e-28,
+  "Srinagar_dry_pm25": 69.4,
+  "Srinagar_wet_pm25": 50.2,
+  "Srinagar_scav_pct": -27.7,
+  "Delhi_dry_pm25": 94.1,
+  "Delhi_wet_pm25": 89.4,
+  "Delhi_scav_pct": -5.0,
+  "Lahore_dry_pm25": 99.4,
+  "Lahore_wet_pm25": 63.9,
+  "Lahore_scav_pct": -35.7,
+  "Patna_dry_pm25": 90.4,
+  "Patna_wet_pm25": 72.8,
+  "Patna_scav_pct": -19.5
+}
