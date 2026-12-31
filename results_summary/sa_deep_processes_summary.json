@@ -1,0 +1,49 @@
+{
+  "vc_log_decomposition_pct": {
+    "blh_share_pct": 69.2,
+    "wind_share_pct": 4.8,
+    "cov_share_pct": 26.1
+  },
+  "cohens_d": [
+    {
+      "driver": "MFC (conv.)",
+      "kash_snow_d": 1.66,
+      "igp_stag_d": -0.24
+    },
+    {
+      "driver": "IVT",
+      "kash_snow_d": 1.64,
+      "igp_stag_d": -1.02
+    },
+    {
+      "driver": "TCWV",
+      "kash_snow_d": 2.56,
+      "igp_stag_d": -0.74
+    },
+    {
+      "driver": "0\u00b0C Level",
+      "kash_snow_d": -1.52,
+      "igp_stag_d": 0.96
+    },
+    {
+      "driver": "T2m",
+      "kash_snow_d": 1.9,
+      "igp_stag_d": -0.52
+    },
+    {
+      "driver": "MSL",
+      "kash_snow_d": -1.81,
+      "igp_stag_d": 0.61
+    },
+    {
+      "driver": "BLH",
+      "kash_snow_d": 0.98,
+      "igp_stag_d": -2.46
+    },
+    {
+      "driver": "Wind\u2081\u2080",
+      "kash_snow_d": -2.22,
+      "igp_stag_d": -2.43
+    }
+  ]
+}

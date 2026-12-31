@@ -1,0 +1,91 @@
+{
+  "era5_compounding": [
+    {
+      "region": "Kashmir_WH",
+      "cold_stag_pct": 8.7,
+      "cold_stag_indep_pct": 6.39,
+      "cold_stag_rr": 1.36,
+      "snow_wind_pct": 1.09,
+      "snow_wind_indep_pct": 6.25,
+      "snow_wind_rr": 0.17
+    },
+    {
+      "region": "HinduKush_Pak",
+      "cold_stag_pct": 6.52,
+      "cold_stag_indep_pct": 6.39,
+      "cold_stag_rr": 1.02,
+      "snow_wind_pct": 4.35,
+      "snow_wind_indep_pct": 6.25,
+      "snow_wind_rr": 0.7
+    },
+    {
+      "region": "NW_India_IGP",
+      "cold_stag_pct": 9.78,
+      "cold_stag_indep_pct": 6.25,
+      "cold_stag_rr": 1.57,
+      "snow_wind_pct": 10.33,
+      "snow_wind_indep_pct": 6.25,
+      "snow_wind_rr": 1.65
+    },
+    {
+      "region": "Central_IGP",
+      "cold_stag_pct": 7.07,
+      "cold_stag_indep_pct": 6.25,
+      "cold_stag_rr": 1.13,
+      "snow_wind_pct": 8.7,
+      "snow_wind_indep_pct": 6.25,
+      "snow_wind_rr": 1.39
+    },
+    {
+      "region": "Central_E_Him",
+      "cold_stag_pct": 12.5,
+      "cold_stag_indep_pct": 6.25,
+      "cold_stag_rr": 2.0,
+      "snow_wind_pct": 8.7,
+      "snow_wind_indep_pct": 6.25,
+      "snow_wind_rr": 1.39
+    }
+  ],
+  "cams_aq_compounding": [
+    {
+      "city": "Srinagar",
+      "cold_pm25_pct": 7.44,
+      "cold_pm25_indep_pct": 6.25,
+      "cold_pm25_rr": 1.19,
+      "p_cold_next3_base_pct": 35.5,
+      "p_cold_next3_after_wet_pct": 47.1,
+      "n_wet_days": 140,
+      "n_triple_days": 1
+    },
+    {
+      "city": "Delhi",
+      "cold_pm25_pct": 11.78,
+      "cold_pm25_indep_pct": 6.25,
+      "cold_pm25_rr": 1.88,
+      "p_cold_next3_base_pct": 33.3,
+      "p_cold_next3_after_wet_pct": 38.9,
+      "n_wet_days": 36,
+      "n_triple_days": 5
+    },
+    {
+      "city": "Lahore",
+      "cold_pm25_pct": 15.5,
+      "cold_pm25_indep_pct": 6.66,
+      "cold_pm25_rr": 2.33,
+      "p_cold_next3_base_pct": 36.2,
+      "p_cold_next3_after_wet_pct": 30.4,
+      "n_wet_days": 46,
+      "n_triple_days": 2
+    },
+    {
+      "city": "Patna",
+      "cold_pm25_pct": 10.95,
+      "cold_pm25_indep_pct": 6.46,
+      "cold_pm25_rr": 1.7,
+      "p_cold_next3_base_pct": 32.0,
+      "p_cold_next3_after_wet_pct": 23.5,
+      "n_wet_days": 17,
+      "n_triple_days": 1
+    }
+  ]
+}
